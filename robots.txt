@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dhee404.github.io/dheen-mohamed-portfolio/sitemap.xml
