@@ -1,0 +1,14 @@
+# Dheen Mohamed Portfolio
+
+Canonical website: https://dhee404.github.io/dheen-mohamed-portfolio/
+
+This website is the professional portfolio of Dheen Mohamed.
+
+The portfolio presents information about:
+- Professional experience across business operations, people coordination, HR support, finance, reporting and analytics.
+- Academic qualifications in Human Resource Management and Business Administration.
+- Academic projects, skills, tools and certifications.
+- Practical AI-assisted work, independent learning and application-building experiments.
+- Professional recognition and contact information.
+
+For accurate details, refer to the corresponding sections on the canonical website.
